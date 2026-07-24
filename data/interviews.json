@@ -1,0 +1,81 @@
+{
+  "featured": "tabletalk",
+  "items": [
+    {
+      "id": "tabletalk",
+      "type": "interview",
+      "title": "청년의 고민을 연구하는 브랜드, 스텐드(ST.END)",
+      "summary": "창업 배경부터 청년의 고민을 대하는 태도까지, 두 대표가 스텐드랩의 시작과 방향을 이야기합니다.",
+      "heroNote": "나호준·안지혜 두 대표가 말하는 창업 배경과 스텐드랩이 만들고 싶은 미래. 행복나눔재단 Table Talk가 조명한 소셜벤처 스텐드의 이야기를 읽어보세요.",
+      "outlet": "Table Talk",
+      "date": "2023.01.12",
+      "image": "images/tabletalk.webp",
+      "imageFit": "contain",
+      "link": "https://www.tabletalk.club/post/18"
+    },
+    {
+      "id": "brunch",
+      "type": "interview",
+      "title": "모두가 '나답게' 사는 세상을 위해",
+      "summary": "경제적 어려움 속에서도 심리학과 코칭을 결합해 프로진로고민러를 만들어낸 창업 초기의 기록.",
+      "outlet": "언더독스 · Brunch",
+      "date": "2019.06.14",
+      "image": "images/brunch.webp",
+      "link": "https://brunch.co.kr/@underdogs/66",
+      "parts": [
+        { "label": "PART 1", "url": "https://brunch.co.kr/@underdogs/66" },
+        { "label": "PART 2", "url": "https://brunch.co.kr/@underdogs/67" }
+      ]
+    },
+    {
+      "id": "ddp",
+      "type": "interview",
+      "title": "고민하는 건 멋진 거야!",
+      "summary": "교육사업에서 문구 브랜드로— 고민 데이터를 심리학 기반 제품으로 풀어내는 개발 과정을 소개합니다.",
+      "outlet": "DDP디자인스토어",
+      "date": "2022.04.19",
+      "image": "images/ddp.webp",
+      "link": "https://www.ddpdesignstore.org/board/view.php?bdId=magazine&sno=29"
+    },
+    {
+      "id": "seoul",
+      "type": "interview",
+      "title": "\"고민은 멋진 것, 즐거운 것, 모험 같은 것\"",
+      "summary": "5주 진로 코칭 프로그램 프로진로고민러의 운영 방식과 참가자 만족도를 직접 설명합니다.",
+      "outlet": "내 손안에 서울",
+      "date": "2020.08.28",
+      "image": "images/seoul.webp",
+      "link": "https://mediahub.seoul.go.kr/archives/1293968"
+    },
+    {
+      "id": "seongdong",
+      "type": "interview",
+      "title": "프로진로고민러가 만든 진로고민플래너가 있는 '스텐드'를 소개합니다",
+      "summary": "30여 개의 직업을 거친 나호준 대표의 경험이 진로고민 플래너로 이어지기까지의 이야기.",
+      "outlet": "성동구 소셜벤처 지원 플랫폼",
+      "date": "2020.12.22",
+      "image": "images/seongdong.webp",
+      "link": "https://bogunso.sd.go.kr/sv/selectBbsNttView.do?bbsNo=507&key=3867&nttNo=237581&pageIndex=1&pageUnit=10"
+    },
+    {
+      "id": "svh",
+      "type": "interview",
+      "title": "오롯이 청년을 위한 소셜벤처 '스텐드(ST.END)'",
+      "summary": "청년기자단이 직접 만난 스텐드, 창업 계기와 사회문제를 해결하는 방식을 묻고 답합니다.",
+      "outlet": "서울소셜벤처허브",
+      "date": "2021.05.20",
+      "image": "images/svh.webp",
+      "link": "https://blog.naver.com/svhcenter/222358903820"
+    },
+    {
+      "id": "designpress",
+      "type": "interview",
+      "title": "'MBTI 과몰입러'를 위한 커스텀 다이어리 'MY-LAB'",
+      "summary": "MBTI 성향별 커스텀 다이어리 'MY-LAB'을 중심으로, 고민을 디자인으로 풀어내는 이야기.",
+      "outlet": "디자인프레스 · 네이버 디자인",
+      "date": "2021.03.03",
+      "image": "images/designpress.webp",
+      "link": "https://blog.naver.com/designpress2016/222263146927"
+    }
+  ]
+}

@@ -76,6 +76,17 @@
       "date": "2021.03.03",
       "image": "images/designpress.webp",
       "link": "https://blog.naver.com/designpress2016/222263146927"
+    },
+    {
+      "id": "thepr",
+      "type": "interview",
+      "title": "유형 테스트, 산업이 되다",
+      "summary": "유형 테스트가 하나의 산업으로 자리잡는 흐름을 다룬 기사에서 스텐드랩이 사례로 소개됐습니다. 나호준 대표는 청년 고민 데이터 1만 3천 건을 바탕으로 유형을 나누고, 이를 온라인 서비스 유입 통로로 활용하고 있다고 설명합니다.",
+      "outlet": "더피알",
+      "date": "확인 필요",
+      "pending": true,
+      "monogram": "더",
+      "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=44901"
     }
   ]
 }
